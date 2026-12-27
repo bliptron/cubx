@@ -30,8 +30,8 @@ Layout
 - `packages/` - `cubx.lpk` (runtime package) and `cubxdsgn.lpk`
   (design-time package: palette registration + property editors).
 - `demo/cubxshow/` - the CubxShow demo application (Lazarus project) and
-  its icon sets/assets under `demo/assets/` and the SVG renderer runtime
-  under `demo/cubxshow/vendor/resvg/`.
+  its icon sets/assets under `demo/cubxshow/assets/` and the SVG renderer
+  runtime under `demo/cubxshow/vendor/resvg/`.
 - `tests/` - headless smoke, DPI-scaling and persistence tests plus the
   dock NC/panels probes.
 - `build/` - `build.sh` (packages, optional `--tests`) and

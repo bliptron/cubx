@@ -34,7 +34,7 @@ unit CubxShowMain;
   - moving toolbars (grip drag) and dockable panels (title-bar drag,
     re-docking between docks, floating),
   - icon display everywhere: toolbars, folder tree and file list, all
-    rasterized at one shared size at runtime from demo/assets/icons/<set>/
+    rasterized at one shared size at runtime from demo/cubxshow/assets/icons/<set>/
     via resvg.dll (see CubxShowIcons).
 
   The layout mirrors CubicAdventurer's Main.dfm: menu-as-toolbar plus
@@ -533,7 +533,7 @@ const
 
 { First existing 'assets/icons' folder walking up from the executable's
   directory (the exe lives in demo/cubxshow/, icon sets in
-  demo/assets/icons/). '' when not found.
+  demo/cubxshow/assets/icons/). '' when not found.
   Note: ExtractFilePath on a trailing-separator path returns the same
   string, so trailing separators are stripped first and the walk-up
   cuts at the last separator manually. }
