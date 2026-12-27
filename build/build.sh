@@ -5,7 +5,17 @@
 set -u
 HERE="$(cd "$(dirname "$0")" && pwd)"
 ROOT="$(cd "$HERE/.." && pwd)"
-LAZBUILD="${LAZBUILD:-C:/Users/Joao/AppData/Local/Lazarus/lazbuild.exe}"
+if [ -z "${LAZBUILD:-}" ]; then
+  if command -v lazbuild >/dev/null 2>&1; then
+    LAZBUILD="$(command -v lazbuild)"
+  elif [ -n "${LOCALAPPDATA:-}" ] && \
+       [ -f "${LOCALAPPDATA//\\//}/Lazarus/lazbuild.exe" ]; then
+    LAZBUILD="${LOCALAPPDATA//\\//}/Lazarus/lazbuild.exe"
+  else
+    echo "BUILD FAILED: lazbuild not found; set LAZBUILD=/path/to/lazbuild" >&2
+    exit 1
+  fi
+fi
 if command -v cygpath >/dev/null 2>&1; then
   LAZARUSDIR="$(cygpath -m "$(dirname "$(cygpath -u "$LAZBUILD")")")"
 else
