@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Package Version="4">
+    <Name Value="cubx"/>
+    <Type Value="RunOnly"/>
+    <Author Value="Cubx authors"/>
+    <CompilerOptions>
+      <Version Value="11"/>
+      <SearchPaths>
+        <IncludeFiles Value="$(ProjOutDir)"/>
+        <OtherUnitFiles Value="../source"/>
+        <UnitOutputDirectory Value="../build/units/$(TargetCPU)-$(TargetOS)"/>
+      </SearchPaths>
+      <Parsing>
+        <SyntaxOptions>
+          <SyntaxMode Value="ObjFPC"/>
+          <CStyleOperator Value="False"/>
+        </SyntaxOptions>
+      </Parsing>
+      <CodeGeneration>
+        <SmartLinkUnit Value="True"/>
+      </CodeGeneration>
+      <Linking>
+        <Options>
+          <Win32>
+            <GraphicApplication Value="True"/>
+          </Win32>
+        </Options>
+      </Linking>
+    </CompilerOptions>
+    <Description Value="Cubx toolbar/docking/items/skins component library (standalone, Lazarus-only)."/>
+    <License Value="MIT License"/>
+    <Version Major="1" Minor="0"/>
+    <Files Count="23">
+      <Item1>
+        <Filename Value="../source/CubxDpi.pas"/>
+        <UnitName Value="CubxDpi"/>
+      </Item1>
+      <Item2>
+        <Filename Value="../source/CubxCommon.pas"/>
+        <UnitName Value="CubxCommon"/>
+      </Item2>
+      <Item3>
+        <Filename Value="../source/CubxItem.pas"/>
+        <UnitName Value="CubxItem"/>
+      </Item3>
+      <Item4>
+        <Filename Value="../source/CubxHook.pas"/>
+        <UnitName Value="CubxHook"/>
+      </Item4>
+      <Item5>
+        <Filename Value="../source/CubxDock.pas"/>
+        <UnitName Value="CubxDock"/>
+      </Item5>
+      <Item6>
+        <Filename Value="../source/CubxSkins.pas"/>
+        <UnitName Value="CubxSkins"/>
+      </Item6>
+      <Item7>
+        <Filename Value="../source/CubxToolbar.pas"/>
+        <UnitName Value="CubxToolbar"/>
+      </Item7>
+      <Item8>
+        <Filename Value="../source/CubxSkinItems.pas"/>
+        <UnitName Value="CubxSkinItems"/>
+      </Item8>
+      <Item9>
+        <Filename Value="../source/CubxToolWindow.pas"/>
+        <UnitName Value="CubxToolWindow"/>
+      </Item9>
+      <Item10>
+        <Filename Value="../source/CubxDockPanels.pas"/>
+        <UnitName Value="CubxDockPanels"/>
+      </Item10>
+      <Item11>
+        <Filename Value="../source/CubxExtItems.pas"/>
+        <UnitName Value="CubxExtItems"/>
+      </Item11>
+      <Item12>
+        <Filename Value="../source/CubxControls.pas"/>
+        <UnitName Value="CubxControls"/>
+      </Item12>
+      <Item13>
+        <Filename Value="../source/CubxEditors.pas"/>
+        <UnitName Value="CubxEditors"/>
+      </Item13>
+      <Item14>
+        <Filename Value="../source/CubxExtEditors.pas"/>
+        <UnitName Value="CubxExtEditors"/>
+      </Item14>
+      <Item15>
+        <Filename Value="../source/CubxColorPickerForm.pas"/>
+        <UnitName Value="CubxColorPickerForm"/>
+      </Item15>
+      <Item16>
+        <Filename Value="../source/CubxPageScroller.pas"/>
+        <UnitName Value="CubxPageScroller"/>
+      </Item16>
+      <Item17>
+        <Filename Value="../source/CubxTabs.pas"/>
+        <UnitName Value="CubxTabs"/>
+      </Item17>
+      <Item18>
+        <Filename Value="../source/CubxCustomizer.pas"/>
+        <UnitName Value="CubxCustomizer"/>
+      </Item18>
+      <Item19>
+        <Filename Value="../source/CubxCustomizerForm.pas"/>
+        <UnitName Value="CubxCustomizerForm"/>
+      </Item19>
+      <Item20>
+        <Filename Value="../source/CubxDefaultSkins.pas"/>
+        <UnitName Value="CubxDefaultSkins"/>
+      </Item20>
+      <Item21>
+        <Filename Value="../source/CubxMDIMRU.pas"/>
+        <UnitName Value="CubxMDIMRU"/>
+      </Item21>
+      <Item22>
+        <Filename Value="../source/CubxImageList.pas"/>
+        <UnitName Value="CubxImageList"/>
+      </Item22>
+      <Item23>
+        <Filename Value="../source/CubxFormPopupMenu.pas"/>
+        <UnitName Value="CubxFormPopupMenu"/>
+      </Item23>
+    </Files>
+    <RequiredPkgs Count="1">
+      <Item1>
+        <PackageName Value="LCL"/>
+      </Item1>
+    </RequiredPkgs>
+    <UsageOptions>
+      <UnitPath Value="$(PkgOutDir)"/>
+    </UsageOptions>
+    <PublishOptions>
+      <Version Value="2"/>
+    </PublishOptions>
+  </Package>
+</CONFIG>

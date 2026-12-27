@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# Cubx line-ending & diff attributes
+#
+# The whole tree is stored and checked out with LF, independent of the local
+# core.autocrlf setting, so behavior is identical on every machine.
+# ---------------------------------------------------------------------------
+
+# Default: let git detect text files, normalize them to LF in the repo, and
+# check them out with LF.
+* text=auto eol=lf
+
+# Shell scripts must stay LF or bash will fail on stray CR characters.
+*.sh text eol=lf
+
+# Pascal / Lazarus sources and project definitions.
+*.pas   text
+*.pp    text
+*.inc   text
+*.lpk   text
+*.lpi   text
+*.lpr   text
+*.lfm   text
+*.dfm   text
+*.dpk   text
+*.dproj text
+*.md    text
+*.xml   text
+*.txt   text
+
+# Known binary formats: never normalize, never attempt a textual diff.
+*.res binary
+*.dcr binary
+*.ico binary
+*.png binary
+*.bmp binary
+*.ppu binary
+*.o   binary
+*.a   binary
+*.dll binary
+*.exe binary

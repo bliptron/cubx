@@ -1,0 +1,63 @@
+# ---------------------------------------------------------------------------
+# Cubx repository ignores
+#
+# Policy: source, project definitions, scripts, docs, demo assets and tests
+# are tracked; every compiled/build artifact and per-user IDE state file is
+# ignored.
+# ---------------------------------------------------------------------------
+
+# ---- Lazarus / FPC build artifacts ----------------------------------------
+*.ppu
+*.o
+*.a
+*.obj
+*.compiled
+*.rst
+*.lrs
+*.or
+*.res
+*.exe
+
+# lazbuild regenerates these package units from the .lpk files on every build.
+packages/cubx.pas
+packages/cubxdsgn.pas
+
+# Package and test build-output trees.
+build/units/
+tests/lib/
+demo/cubxshow/lib/
+
+# Test-program runtime output (logs, INI data, probe dumps, IDE backups).
+tests/*.log
+tests/*.ini
+tests/*.txt
+tests/backup/
+
+# ---- Internal dev material -------------------------------------------------
+# internal/ holds the port's dev notes (the naming map + the legal record).
+# Kept untracked by design: dev material, never shipped, never committed.
+internal/
+
+# ---- Release staging ------------------------------------------------------
+dist/
+*.zip
+
+# ---- Lazarus IDE per-user state -------------------------------------------
+# Machine-specific package links (absolute paths + timestamps), project
+# session files, identifier cache, etc.
+packagefiles.xml
+*.lps
+*.identcache
+*.local
+*.projdefs
+*.session
+
+# ---- Editor / OS junk -----------------------------------------------------
+*~
+*.bak
+*.orig
+*.rej
+backup/
+.DS_Store
+Thumbs.db
+desktop.ini

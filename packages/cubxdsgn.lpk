@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Package Version="5">
+    <Name Value="cubxdsgn"/>
+    <Type Value="DesignTime"/>
+    <Author Value="Cubx authors"/>
+    <CompilerOptions>
+      <Version Value="11"/>
+      <SearchPaths>
+        <OtherUnitFiles Value="../source"/>
+        <UnitOutputDirectory Value="../build/units/$(TargetCPU)-$(TargetOS)"/>
+      </SearchPaths>
+      <Other>
+        <CustomOptions Value="$(IDEBuildOptions)"/>
+      </Other>
+    </CompilerOptions>
+    <Description Value="Cubx design-time registration (palette + image-index property editor; best-effort, may lag runtime)."/>
+    <License Value="MIT License"/>
+    <Version Major="1" Minor="0"/>
+    <Files Count="1">
+      <Item1>
+        <Filename Value="../source/CubxReg.pas"/>
+        <HasRegisterProc Value="True"/>
+        <UnitName Value="CubxReg"/>
+      </Item1>
+    </Files>
+    <RequiredPkgs Count="2">
+      <Item1>
+        <PackageName Value="cubx"/>
+      </Item1>
+      <Item2>
+        <PackageName Value="IDEIntf"/>
+      </Item2>
+    </RequiredPkgs>
+    <UsageOptions>
+      <UnitPath Value="$(PkgOutDir)"/>
+    </UsageOptions>
+    <PublishOptions>
+      <Version Value="2"/>
+    </PublishOptions>
+  </Package>
+</CONFIG>

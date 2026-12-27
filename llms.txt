@@ -1,0 +1,27 @@
+# Cubx — LLM / AI agent index
+
+Cubx is a standalone Lazarus/LCL (FPC 3.2.2, Windows x86_64-win64) component library. It is LCL-only; do not add VCL/Delphi paths.
+
+Primary entry points:
+- AGENTS.md — coding-agent rules and verification commands
+- docs/index.md — documentation map
+- docs/getting-started.md — install packages, initialization order, minimal form
+- docs/architecture.md — layers, units, core concepts, ownership rules
+- docs/api/index.md — exact public interface declarations for all 24 units
+- docs/migration-guide.md — refactor workflow for legacy TB2K/SpTBXLib applications
+- docs/naming-map.md — authoritative legacy identifier mapping and dropped/reshaped/port-only inventory
+- docs/limitations.md — known gaps, dropped members/enums, design-time scope
+- docs/guides/ — task guides: docking-and-persistence, items-toolbars-menus, skins-and-customizer, controls-editors-tabs, form-popups-and-mru, high-dpi
+- tests/ — smoke, DPI-scaling, persistence tests and dock probes
+- demo/cubxshow/ — CubxShow showcase application (Lazarus project)
+
+Build:
+- lazbuild --build-mode=Default packages/cubx.lpk
+- lazbuild --build-mode=Default packages/cubxdsgn.lpk
+
+Important facts:
+- Runtime package has 23 units; design package has CubxReg only.
+- Include CubxDefaultSkins in uses to register built-in skins; call CubxSetProcessDpiAwareness early before creating windows.
+- Name every dock/window for position persistence; use CubxIniSavePositions/LoadPositions and CubxDockPanelIniSavePositions/LoadPositions for panels.
+- CubxIsProcessDpiAware dynamically queries process DPI awareness (shcore GetProcessDpiAwareness, older-Windows IsProcessDPIAware fallback).
+- Dropped: VCL styles/sknDelphiStyle backend, glass painting, ImageName, Padding, AutoDropDownWidth, Ctl3D/ParentCtl3D, StyleName, OnCanResize publication, form FormCreate handlers, legacy items/components/image-name design editors.
