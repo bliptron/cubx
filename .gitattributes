@@ -38,3 +38,13 @@
 *.a   binary
 *.dll binary
 *.exe binary
+
+# GitHub/GitLab Linguist: this is a Lazarus/Pascal (FPC) project.
+*.pas   linguist-language=Pascal
+*.pp    linguist-language=Pascal
+*.lpr   linguist-language=Pascal
+*.lpk   linguist-language=XML
+*.lpi   linguist-language=XML
+docs/** linguist-documentation
+demo/assets/** linguist-detectable=false
+demo/cubxshow/vendor/** linguist-vendored
